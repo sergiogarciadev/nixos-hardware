@@ -101,6 +101,7 @@
           beagleboard-pocketbeagle = import ./beagleboard/pocketbeagle;
           chuwi-minibook-x = import ./chuwi/minibook-x;
           deciso-dec = import ./deciso/dec;
+          dell-alienware-m15-r6 = import dell/alienware/m15-r6/default.nix;
           dell-e7240 = deprecated "1326" "dell-e7240" (import ./dell/e7240);
           dell-g3-3779 = import ./dell/g3/3779;
           dell-g3-3579 = import ./dell/g3/3579;
